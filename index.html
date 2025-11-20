@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bot VIP</title>
+<style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px; }
+    .container { max-width: 500px; margin: auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    h1, h2 { text-align: center; }
+    .plan { margin-bottom: 15px; padding: 10px; border: 1px solid #ddd; border-radius: 8px; }
+    .plan:hover { background: #f0f0f0; }
+    button { display: block; width: 100%; padding: 10px; margin-top: 10px; background: #4CAF50; color: #fff; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; }
+    button:hover { background: #45a049; }
+    input, textarea { width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 10px; border-radius: 6px; border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Assinaturas VIP Bot</h1>
+
+    <div class="plan">
+        <strong>Grupo VIP Vitalício</strong> - R$10,00 💎
+        <p>Vantagens:</p>
+        <ul>
+            <li>Acesso ilimitado ao grupo VIP</li>
+            <li>Receba figurinhas exclusivas</li>
+            <li>Suporte prioritário</li>
+        </ul>
+        <button onclick="showPix('10,00')">Pagar R$10,00</button>
+    </div>
+
+    <div class="plan">
+        <strong>Aluguel no Seu Privado</strong> - R$15,00/mês 🔥
+        <p>Vantagens:</p>
+        <ul>
+            <li>Chat privado com o bot</li>
+            <li>Receba atualizações exclusivas</li>
+            <li>Prioridade em comandos especiais</li>
+        </ul>
+        <button onclick="showPix('15,00')">Pagar R$15,00</button>
+    </div>
+
+    <h2>Comprar Moedas 💰</h2>
+
+    <div class="plan">
+        <strong>5000 moedas</strong> - R$4,99
+        <button onclick="showPix('4,99', '5000 moedas')">Comprar</button>
+    </div>
+
+    <div class="plan">
+        <strong>20000 moedas</strong> - R$14,99
+        <button onclick="showPix('14,99', '20000 moedas')">Comprar</button>
+    </div>
+
+    <div class="plan">
+        <strong>50000 moedas</strong> - R$29,99
+        <button onclick="showPix('29,99', '50000 moedas')">Comprar</button>
+    </div>
+
+    <div class="plan">
+        <strong>200000 moedas</strong> - R$39,99
+        <button onclick="showPix('39,99', '200000 moedas')">Comprar</button>
+    </div>
+
+    <div id="pixContainer" style="display:none;">
+        <h2>Pagamento via Pix</h2>
+        <p>Chave Pix: <strong>81991595640</strong></p>
+        <p>Após efetuar o Pix, envie o comprovante para o número acima.</p>
+        <textarea id="comprovante" placeholder="Cole aqui o comprovante"></textarea>
+        <button onclick="enviarComprovante()">Enviar Comprovante</button>
+    </div>
+</div>
+
+<script>
+function showPix(valor, produto='Plano VIP'){
+    alert(`Você selecionou: ${produto}. Faça o Pix de R$${valor} para 81991595640 e envie o comprovante.`);
+    document.getElementById('pixContainer').style.display = 'block';
+}
+
+function enviarComprovante(){
+    const comprovante = document.getElementById('comprovante').value;
+    if(!comprovante) {
+        alert('Por favor, cole o comprovante!');
+        return;
+    }
+    alert('Comprovante enviado! Aguarde a confirmação.');
+    document.getElementById('comprovante').value = '';
+    // Aqui você pode integrar com backend ou enviar email, WhatsApp etc.
+}
+</script>
+
+</body>
+                                                    </html>
